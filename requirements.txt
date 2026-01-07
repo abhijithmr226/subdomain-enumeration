@@ -1,0 +1,4 @@
+dnspython
+aiohttp
+requests
+rich
